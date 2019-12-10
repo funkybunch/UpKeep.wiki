@@ -1,7 +1,9 @@
 If you use [Signal](https://signal.org/), you can have UpKeep message you via the Signal App when something goes wrong.  UpKeep can interface with [Signal-CLI](https://github.com/AsamK/signal-cli) out of the box.
 
 ## Install Signal-CLI separately
-You must first install [Signal-CLI System-Wide](https://github.com/AsamK/signal-cli#install-system-wide-on-linux).  The instructions in the `README` are for Linux but should work for any Unix-based operating system (I got it working on macOS just fine).  **If you do not install Signal-CLI system-wide, the Signal Integration will not work.**
+You must first install [Signal-CLI System-Wide](https://github.com/AsamK/signal-cli#install-system-wide-on-linux).  The instructions in the `README` are for Linux but should work for any Unix-based operating system (I got it working on macOS just fine).
+
+**If you do not install Signal-CLI system-wide, the Signal Integration will not work.**
 
 I recommend creating a second Signal account for your monitoring system to send from.  You can use services like [Google Voice](https://voice.google.com) to get another phone number to register the account with.
 
